@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyberbullying Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Cyberbullying Detection Demo</h1>
+      <p class="subtitle">Client-side, rule-based detector for educational purposes.</p>
+    </header>
+    <main>
+      <section class="input-section">
+        <label for="text-input">Enter text to analyze</label>
+        <textarea id="text-input" rows="10" placeholder="Type or paste text..."></textarea>
+        <div class="hint">Your text is processed entirely in your browser.</div>
+      </section>
+      <section class="output-section">
+        <div class="summary">
+          <div class="score">
+            <strong>Overall Risk:</strong>
+            <span id="risk-score">0</span>/100
+            <span id="risk-badge" class="badge low">Low</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h2>Highlights</h2>
+          <div class="highlighted" id="highlighted"></div>
+        </div>
+        <div class="panel">
+          <h2>Explanations</h2>
+          <div class="explanations" id="explanations"></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <small>Note: This is a simple demo and not a production moderation tool.</small>
+    </footer>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
