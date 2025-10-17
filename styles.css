@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0b1220;
+  background: #f7f9fc;
+}
+
+#app { max-width: 960px; margin: 0 auto; padding: 24px; }
+header { margin-bottom: 16px; }
+header h1 { margin: 0; font-size: 28px; }
+header .subtitle { margin: 6px 0 0; color: #4b5563; }
+
+main { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.input-section, .output-section { background: white; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; }
+
+.input-section label { display: block; font-weight: 600; margin-bottom: 8px; }
+textarea#text-input {
+  width: 100%;
+  padding: 12px;
+  resize: vertical;
+  min-height: 160px;
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #fbfdff;
+}
+textarea#text-input:focus { outline: 3px solid #dbeafe; border-color: #93c5fd; background: #fff; }
+.hint { margin-top: 8px; color: #6b7280; font-size: 12px; }
+
+.summary { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.score { display: flex; align-items: center; gap: 8px; }
+.badge { padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+.badge.low { background: #e6f7ec; color: #117a36; }
+.badge.medium { background: #fff3cd; color: #8a6d3b; }
+.badge.high { background: #fde2e2; color: #991b1b; }
+
+.panel { border-top: 1px dashed #e5e7eb; padding-top: 10px; margin-top: 6px; }
+.panel h2 { margin: 0 0 8px; font-size: 16px; color: #111827; }
+
+.highlighted {
+  white-space: pre-wrap; /* preserve spaces and newlines */
+  line-height: 1.6;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f8fafc;
+  border: 1px solid #eef2f7;
+  min-height: 48px;
+}
+
+.hit { padding: 1px 2px; border-radius: 6px; }
+.hit-insult { background: #ffe0e6; border-bottom: 2px solid #ff3366; }
+.hit-profanity { background: #fff3cd; border-bottom: 2px solid #ff9800; }
+.hit-threat { background: #ffe0cc; border-bottom: 2px solid #ff5722; }
+.hit-harassment { background: #e0f7ff; border-bottom: 2px solid #03a9f4; }
+.hit-uppercase { background: #eaeaff; border-bottom: 2px solid #3f51b5; }
+.hit-emphasis { background: #eaf7ff; border-bottom: 2px solid #2196f3; }
+.hit-elongation { background: #f0f7ff; border-bottom: 2px solid #90caf9; }
+
+.explanations { display: grid; gap: 8px; }
+.explanation-item { display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid #eef2f7; border-radius: 10px; background: #fafcff; }
+.expl-label { font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.03em; }
+.expl-label.insult { background: #ffe0e6; color: #7f1d1d; }
+.expl-label.profanity { background: #fff3cd; color: #7a4d00; }
+.expl-label.threat { background: #ffe0cc; color: #7c2d12; }
+.expl-label.harassment { background: #e0f7ff; color: #0c4a6e; }
+.expl-label.uppercase, .expl-label.emphasis, .expl-label.elongation { background: #eef2ff; color: #1e3a8a; }
+.expl-text { color: #374151; }
+
+footer { margin-top: 16px; color: #6b7280; }
+
+@media (min-width: 900px) {
+  main { grid-template-columns: 1fr 1fr; }
+  .output-section { grid-column: span 2; }
+}
